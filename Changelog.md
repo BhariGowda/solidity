@@ -7,6 +7,7 @@ Language Features:
 * Yul: `dupn` and `swapn` are reserved identifiers when compiling for the Amsterdam EVM version.
 
 Compiler Features:
+* Code Generator: Use `DUPN` and `SWAPN` when compiling for the Amsterdam EVM version ([EIP-8024](https://eips.ethereum.org/EIPS/eip-8024)).
 * Commandline Interface: Emit a deprecation warning for the `--machine` option.
 * Commandline Interface: Emit a deprecation warning for the `--yul-dialect` option.
 * Yul IR Code Generation: Check for `callvalue()` only once in the dispatcher if the contract has no payable functions in order to reduce the code size.
